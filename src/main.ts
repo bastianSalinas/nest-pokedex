@@ -10,6 +10,10 @@ async function bootstrap() {
     new ValidationPipe({
       whitelist: true,            // quita las propiedades que no están en el DTO
       forbidNonWhitelisted: true, // lanza error si mandan propiedades de más
+      transform: true,
+      transformOptions: {
+        enableImplicitConversion: true,
+      }
     }),
   );
 
